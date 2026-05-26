@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "70017509562",
+    "project_id": "btth-buoi2",
+    "storage_bucket": "btth-buoi2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:70017509562:android:26dceb434a59aa18c1ba83",
+        "android_client_info": {
+          "package_name": "com.THBuoi2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "70017509562-1ap9iqkf1je2i14dd5ov2vr38a6eodha.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBk6OLFlf_0jSkLcHWJP3lNGYnREPkL_cI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "70017509562-1ap9iqkf1je2i14dd5ov2vr38a6eodha.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
